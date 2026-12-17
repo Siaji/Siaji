@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Siaji
-- 👀 I’m A SENIOR TECHNICAL DEVOPS ENGINEER
-- 💞️ I’m looking to collaborate on DevOps
+- 👀 I’m A SENIOR TECHNICAL DEVOPS ENGINEER with over 10 years of experience architecting high-availability cloud solutions 
+- 💞️ Expert in leading cloud adoption strategies, embedding security into CI/CD pipelines and applying Site Reliability Engineering (SRE) principles to ensure 99.99% uptime
 - 📫 How to reach me siajichris@gmail.com
 
 <!---
