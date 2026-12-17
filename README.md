@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Siaji
-- 👀 I’m interested in Fintech Engineering
-- 🌱 I’m currently learning DevOps
+- 👀 I’m A SENIOR TECHNICAL DEVOPS ENGINEER
 - 💞️ I’m looking to collaborate on DevOps
 - 📫 How to reach me siajichris@gmail.com
 
